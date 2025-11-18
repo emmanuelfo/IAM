@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered IAM JML Simulator",
+  "description": "An intelligent web-based simulator for Identity and Access Management (IAM) Joiner, Mover, and Leaver (JML) processes. This tool uses AI to provide smart group suggestions and risk analysis, allowing you to visualize and optimize user lifecycle management in a safe, dry-run environment.",
+  "requestFramePermissions": []
+}
